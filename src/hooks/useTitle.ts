@@ -1,0 +1,2 @@
+import {useEffect} from 'react';
+export function useTitle(title:string,description?:string){useEffect(()=>{document.title=title+' | Sri Yaksha Technologies';if(description)document.querySelector('meta[name="description"]')?.setAttribute('content',description);return()=>{document.querySelector('meta[name="description"]')?.setAttribute('content','Software development and IT services in Telangana, India.');};},[title,description]);}
